@@ -9,4 +9,4 @@
 With a computer
 
 # Capstone Design
-* [SEC335 Target Decomposition]
+* [[SEC335 Target Decomposition]]
