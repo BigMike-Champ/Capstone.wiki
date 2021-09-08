@@ -1,5 +1,5 @@
 
-![](https://atlas.mindmup.com/2021/09/b6ddc510102e11ec809ffbad07e1eb88/sec335_target_generation/thumb.png)
+![](https://drive.google.com/file/d/1p2HIFtK1BfK5qT8ctKF2mHoTFruhDYeP/view?usp=sharing)
 
 
 Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/427337f0102e11ec9e100da64278a3c1/sec335_target_generation/index.html)
@@ -19,7 +19,7 @@ Have to be able to be done within reasonable skill levels I.E no state level dif
 
 # Service
 
-Find service versions that are vulnerable to be attacked
+Find versions of common services that are vulnerable to be attacked
 
 # How its found in an environment
 
@@ -51,7 +51,7 @@ Manage the services on the machine to work in tandem to allow exploitation
 
 # Clone
 
-Utilize VM vlones
+Utilize VM Clones
 
 # Scalability
 
@@ -71,15 +71,15 @@ Different ways to move through targets as in Network traversal
 
 # Escalating Difficulty
 
-Different skill levels and complexity
+Different skill levels and complexity need to be included
 
 # Vulnerabilities
 
-Decide the vulnerability focus on what types should be present (Web, Network, Shell) etc
+Decide the vulnerability focus on what types should be present (Web, Network, Shell) etc.
 
 # Identify
 
-Identify what the vulnerability actually is
+Identify what the vulnerability actually is that we want implemented
 
 # Test
 
