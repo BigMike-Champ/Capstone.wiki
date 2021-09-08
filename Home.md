@@ -1,5 +1,5 @@
 # About Me:
-* Linkedin
+* [Linkedin](https://www.linkedin.com/in/michaeljosephverdi/)
 * [Email](michael.verdi@mymail.champlain.edu)
 
 ## [[Topics]]
