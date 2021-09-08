@@ -1,5 +1,5 @@
 
-![](https://drive.google.com/file/d/1p2HIFtK1BfK5qT8ctKF2mHoTFruhDYeP/view?usp=sharing)
+![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/Capture.PNG)
 
 
 Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/427337f0102e11ec9e100da64278a3c1/sec335_target_generation/index.html)
