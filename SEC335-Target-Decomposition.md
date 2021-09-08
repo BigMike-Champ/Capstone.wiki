@@ -85,6 +85,10 @@ There has to be a system to fix any issues with ansible deployments.
 
 Deploying and designing the network
 
+# ESXI
+
+Utilizing the Vsphere ESXI to host these images the machines have to be secure and deployable utilizing the vSphere tools.
+
 # Subnetting
 
 The environment has to be separated along subnets to allow for different types of network attacks and for a tiered difficulty system.
@@ -120,3 +124,4 @@ Maintain and record how the vulnerability is actually exploited
 # Document
 
 Record what is implemented and how it will be implemented
+
