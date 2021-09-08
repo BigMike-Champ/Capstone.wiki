@@ -2,7 +2,7 @@
 ![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/Capture.PNG)
 
 
-Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/205648c0104b11eca3fdada01db68e6e/free_mind_map/index.html)
+Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/b56fba80104c11ec8437a792843a70d5/free_mind_map/index.html)
 # Notes From Mindmap
 
 # Targets
