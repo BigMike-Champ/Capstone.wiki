@@ -3,39 +3,39 @@
 
 
 Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/b56fba80104c11ec8437a792843a70d5/free_mind_map/index.html)
-# Notes From Mindmap
 
+# ### Mind Map Outline
 ## Targets
 
 The end goal is to have several of these generated for the projects containing different vulnerabilities
 
 ## CVE
 
-Have to include different CVE's to be exploited and the ways they can be exploited in the machine
+Have to include different CVE's to be exploited and the ways they can be exploited in the machine will be researched utilizing various online resources
 
 ## Difficulty
 
-Have to be able to be done within reasonable skill levels I.E no state level difficulty
+Have to be able to be done within reasonable skill levels for a student. Have to take this into account throughout design process I.E no state level actor difficulty
 
 ## Service
 
-Find versions of common services that are vulnerable to be attacked
+Will need tp find versions of common services that are vulnerable to be attacked that wish to be utilized. Services such as Apache, SMB, and others are included
 
 ## How its found in an environment
 
-Take into account how the vulnerability is exploited in the real world
+Will need to take into account how the vulnerability is exploited in the real world and found in the wild
 
 ## Research
 
-Identify how and where different vulnerabilities are going to be
+Identify how and where different vulnerabilities are going to be located within these machines
 
 ## What type of vulnerability
 
-How is this attacked and is that able to be replicated in a vsphere environment without compromising the whole setup.
+How is this attacked and is that able to be replicated within a vsphere environment without compromising the whole setup will be crucial for this project.
 
 ## How is this beneficial
 
-How beneficial is this vulnerability for a classroom environment and within the goals of the class
+How beneficial is this vulnerability for a classroom environment and within the goals of the class. Will it teach students the intended pentesting goal or will it just be another lab
 
 ## Image
 
