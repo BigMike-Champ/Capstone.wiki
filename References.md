@@ -4,19 +4,19 @@
 |  | This is an good description of the importance of cybersecurity training and ways it can be digitally achieved |
 | [2](references#2) | [R. Oslejsek, et al.,"Conceptual Model of Visual Analytics for Hands-on Cybersecurity Training" in IEEE Transactions on Visualization & Computer Graphics, vol. 27, no. 08, pp. 3425-3437, 2021.](https://eds-b-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=3&sid=0f9b995b-c4a9-4cf6-9ce9-32ca3d570af3%40sessionmgr103&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=edseee.9018081&db=edseee).
 | |  Discusses the importance of utilizing training for cybersecurity showing the importance of our project  |
-| [3](references#3) | https://docs.vmware.com/en/VMware-vSphere/6.5/com.vmware.vsphere.install.doc/GUID-48AC6D6A-B936-4585-8720-A1F344E366F9.html 
+| [3](references#3) | [mihaylovam. Customizing Installations with VSphere ESXi Image Builder. https://docs.vmware.com/en/VMware-vSphere/6.5/com.vmware.vsphere.install.doc/GUID-48AC6D6A-B936-4585-8720-A1F344E366F9.html. Accessed 10 Sept. 2021.](https://docs.vmware.com/en/VMware-vSphere/6.5/com.vmware.vsphere.install.doc/GUID-48AC6D6A-B936-4585-8720-A1F344E366F9.html) 
 | | Vsphere documentation on how to build vsphere images to be utilized |
-| [4](references#4) | ansible
-| |
-| [5](references#5) | ansible
-| text |
-| [6](references#6) | ansible
-| Text |
-| [7](references#7) | ansible
-| Text |
-| [8](references#8) | ansible
-| Text |
-| [9](references#9) | ansible
-| Text |
-| [10](references#10) | ansible
-| Text |
+| [4](references#4) | [Hassan, Ashraf. “Automate Virtual Machine Deployment with Ansible: The Playbooks.” Enable Sysadmin, Red Hat, Inc., https://www.redhat.com/sysadmin/deployment-ansible-playbooks. Accessed 10 Sept. 2021.](https://www.redhat.com/sysadmin/deployment-ansible-playbooks) |
+| | Deploying VM's from redhats ansible documentation
+| [5](references#5) | [OWASP Web Security Testing Guide. https://owasp.org/www-project-web-security-testing-guide/. Accessed 10 Sept. 2021.](https://owasp.org/www-project-web-security-testing-guide/)
+|  | OWASP web testing guide which could assist in starting to exploit the vulnerabilities and which ones should be included.
+| [6](references#6) | [“Installing Hyper-V Enhanced Session Mode (Guest Tools)  Kali Linux Documentation.” Kali Linux, https://www.kali.org/docs/virtualization/install-hyper-v-guest-enhanced-session-mode/. Accessed 10 Sept. 2021.](https://www.kali.org/docs/virtualization/install-hyper-v-guest-enhanced-session-mode/)
+|  | Discusses how Kali operates in a Hyper-V environment and how the OS seeks to perform its functions within the environment.
+| [7](references#7) | [CVE - CVE. https://cve.mitre.org/. Accessed 10 Sept. 2021.](https://cve.mitre.org/)
+| | Source to research CVE's to be implemented into the target machines
+| [8](references#8) | [Welcome to Faulkner’s Advisory for IT Studies. http://www.faulkner.com.cobalt.champlain.edu/products/faulknerlibrary/. Accessed 10 Sept. 2021.](http://www.faulkner.com.cobalt.champlain.edu/products/faulknerlibrary/)
+| |  This one discusses the importance of ethical hacking and different concepts and tools that should be used.
+| [9](references#9) | [Bug Bounty Hunting for Web Security: Find and Exploit Vulnerabilities in Web Sites and Applications. learning.oreilly.com, https://learning.oreilly.com/library/view/bug-bounty-hunting/9781484253915/. Accessed 10 Sept. 2021.](https://learning.oreilly.com/library/view/bug-bounty-hunting/9781484253915/)
+| |  Discusses Web application testing and ways to learn the process which vulnerabilites could be implemented around to teach this process
+| [10](references#10) | [Kali Linux - An Ethical Hacker’s Cookbook - Second Edition. learning.oreilly.com, https://learning.oreilly.com/library/view/kali-linux/9781789952308/. Accessed 10 Sept. 2021.](https://learning.oreilly.com/library/view/kali-linux/9781789952308/)
+| | Utilize tools in order to attack and decide which CVE's to use in the development of targets.
