@@ -1,5 +1,5 @@
 
-![](https://github.com/BigMike-Champ/Tech_Journal/blob/master/Capture.PNG)
+![](https://github.com/BigMike-Champ/Capstone/blob/main/Capture.PNG)
 
 
 Created with Mindmup and located [here](https://atlas.mindmup.com/2021/09/2d1824b011e611eca587657ba21b61bf/free_mind_map/index.html)
