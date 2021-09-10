@@ -93,35 +93,35 @@ Utilizing the Vsphere ESXI to host these images the machines have to be secure a
 
 The environment has to be separated along subnets to allow for different types of network attacks and for a tiered difficulty system allowing for escalating stages and different types of network movement.
 
-# Difficulty Level
+## Difficulty Level
 
 Different ways to move through targets as in Network traversal should be addressed and allow for a greater degree of attack complexity.
 
-# Escalating Difficulty
+## Escalating Difficulty
 
 Different skill levels and complexity need to be included as students move further into the network environment and become more experienced.
 
-# Solutions for traversal
+## Solutions for traversal
 
 Port forwarding and other techniques need to be utilized to permit students to traverse different targets and experience a full attack such as persistence and deep network traversal.
 
-# Vulnerabilities
+## Vulnerabilities
 
 Decide the vulnerability focus and decide what types should be present within different machine for goals (Web, Network, Shell) etc.
 
-# Identify
+## Identify
 
 Identify what the vulnerability actually is that we want implemented on different machines and that are needed to obtain the desired skills for the course.
 
-# Test
+## Test
 
 Perform tests to make sure the vulnerabilities are the intended difficulty and are set up correctly as if they were found in a production network.
 
-# How exploited
+## How exploited
 
 Maintain and record how the vulnerability is actually exploited for future alterations and understanding of the process.
 
-# Document
+## Document
 
 Record what is implemented and how it will be incorporated into the network
 
