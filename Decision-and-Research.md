@@ -1,0 +1,1 @@
+The Vulnerability we decided upon was a CVE for a wordpress payment plugin. It allows for html injections into the database and can be used to execute remote code for the attacker. The CVE is located at https://www.exploit-db.com/exploits/50246 and is being installed on Centos. This was a group decision. 
