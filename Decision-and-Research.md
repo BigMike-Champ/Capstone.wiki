@@ -1,1 +1,1 @@
-This will be a vulnerability found on Exploitdb that we will decide as a group is the path we would like to pursue
+This will be a vulnerability found on Exploitdb that we will decide as a group is the path we would like to pursue. It will involve finding the OS, specific version of the software and the tools/methods of attack. 
