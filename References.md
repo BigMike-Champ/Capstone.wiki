@@ -20,3 +20,5 @@
 | |  Discusses Web application testing and ways to learn the process which vulnerabilites could be implemented around to teach this process
 | [10](references#10) | [Kali Linux - An Ethical Hacker’s Cookbook - Second Edition. learning.oreilly.com, https://learning.oreilly.com/library/view/kali-linux/9781789952308/. Accessed 10 Sept. 2021.](https://learning.oreilly.com/library/view/kali-linux/9781789952308/)
 | | Utilize tools in order to attack and decide which CVE's to use in the development of targets.
+| [11](references#11) | [Offensive Security’s Exploit Database Archive. https://www.exploit-db.com/. Accessed 8 Oct. 2021.](https://learning.oreilly.com/library/view/kali-linux/9781789952308/)
+| | Where our vulnerabilities come from and are based on how to set up the cve's on boxes.
