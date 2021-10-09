@@ -6,7 +6,7 @@
 
 
 # Capstone Implementation
-With a computer
+
 
 # Capstone Design
 * [[SEC335 Target Decomposition]]
@@ -14,3 +14,6 @@ With a computer
 
 * [[Vulnerabilities]]
 * [[Target 1 Documentation]] 
+
+
+* [[Design Project 1]]
