@@ -20,3 +20,4 @@
 * [[Design Project 2]]
 
 * [[Implications 1]]
+* [[Implications 2]]
