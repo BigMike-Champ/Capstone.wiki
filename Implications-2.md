@@ -10,10 +10,12 @@ For economic concerns and implications, this project will save money for student
 
 
 ## Sources:
-These sources lend to the idea that saving money but hosting things internally and not requiring significant investment on an individual's part to handle these lab permits the student to
+These sources lend to the idea that saving money but hosting things internally and not requiring significant investment on an individual's part to handle these lab permits the student to more easily solve these issues and save money. The cost of computers has gone up and these sources reflect the need to mitigate the cost of computers that students have to take into account. 
 
 
 Ridley, Jacob. “The tragic state of PC building in 2021.” PC Gamer, 16, Apr. 2021,
 https://www.pcgamer.com/pc-building-in-2021/
 
+“How Much Should a Business Computer Cost?” Business.Org, 18 June 2017, 
+https://www.business.org/finance/cost-management/much-computer-cost/.
 
