@@ -4,6 +4,8 @@ This project is all about the development and deployment of servers and hosts th
 
 ## Problem
 
-The SEC335 Ethical Hacking 
+The SEC335 Ethical Hacking course is a class taught at Champlain that focuses on teaching cybersecurity students hacking skills from a red team perspective. However the nature of technology means that the exploits being taught in the quickly fall out of date and the current class layout means it is not easily adaptable for remote work or large amounts of students. 
 
 ## Purpose
+
+The purpose of this capstone project is to 
