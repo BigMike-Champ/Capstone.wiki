@@ -8,4 +8,6 @@ The SEC335 Ethical Hacking course is a class taught at Champlain that focuses on
 
 ## Purpose
 
-The purpose of this capstone project is to 
+The purpose of this capstone project is to leverage experience in configuration, penetration testing and research to develop and deploy new vulnerable machines for the client Devin. These machines will then be centrally managed and deployed for ethical hacking courses to utilize and students to attack. The same way theses students would use a service such as Hackthebox or TryHackMe, they will get the same experience in this course. 
+
+This capstone will allow the researcher to learn technologies such as Ansible and Vmware and new current CVE's and trends in order to build deployed targets of desired complexity and educational value. The main interest is in discovering CVE's and learning how they are in an environment in the wild for the most realistic setup. 
