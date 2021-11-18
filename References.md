@@ -22,3 +22,7 @@
 | | Utilize tools in order to attack and decide which CVE's to use in the development of targets.
 | [11](references#11) | [Offensive Security’s Exploit Database Archive. https://www.exploit-db.com/. Accessed 8 Oct. 2021.](https://learning.oreilly.com/library/view/kali-linux/9781789952308/)
 | | Where our vulnerabilities come from and are based on how to set up the cve's on boxes.
+| [12](references#12) | [Resende, Rafael. “Cockpit CMS 0.6.1 - Remote Code Execution.” Exploit Database, 7 Jan. 2021, https://www.exploit-db.com/exploits/49390.](https://www.exploit-db.com/exploits/49390)
+| | Project 2 vulnerability
+| [13](references#13) | [“PHP Code Injection in Versions < 0.6.1 · Issue #1382 · Agentejo/Cockpit.” GitHub, https://github.com/agentejo/cockpit/issues/1382. Accessed 17 Nov. 2021.](https://github.com/agentejo/cockpit/issues/1382)
+| | Proof of Concept that shows this vulnerability works
