@@ -8,10 +8,10 @@
 # Capstone Implementation
 
 * [[Dependencies]]
-* [[Spring Box 1]]
-* [[Spring Box 2]]
-* [[Spring Box 3]]
-* [[Spring Box 4]]
+* [Spring Box 1](https://github.com/BigMike-Champ/Capstone/milestone/3)
+* [Spring Box 2](https://github.com/BigMike-Champ/Capstone/milestone/4)
+* [Spring Box 3](https://github.com/BigMike-Champ/Capstone/milestone/5)
+* [Spring Box 4](https://github.com/BigMike-Champ/Capstone/milestone/6)
 
 
 # Capstone Design
