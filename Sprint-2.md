@@ -2,5 +2,5 @@
 
 ## Objectives
 
-Board:
-https://github.com/BigMike-Champ/Capstone/projects/3
+### Board:
+[Spring Board](https://github.com/BigMike-Champ/Capstone/projects/3)
