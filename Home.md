@@ -9,6 +9,7 @@
 
 * [[Dependencies]]
 * [Spring Box 1](https://github.com/BigMike-Champ/Capstone/milestone/3)
+* [[Sprint 1]]
 * [Spring Box 2](https://github.com/BigMike-Champ/Capstone/milestone/4)
 * [Spring Box 3](https://github.com/BigMike-Champ/Capstone/milestone/5)
 * [Spring Box 4](https://github.com/BigMike-Champ/Capstone/milestone/6)
