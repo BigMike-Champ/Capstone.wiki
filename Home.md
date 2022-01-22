@@ -13,6 +13,11 @@
 * [Spring Box 3](https://github.com/BigMike-Champ/Capstone/milestone/5)
 * [Spring Box 4](https://github.com/BigMike-Champ/Capstone/milestone/6)
 
+
+***
+[[Reflections]]
+***
+
 | Sprint    | 
 | ----------- | 
 | [[Sprint 1]] | 
