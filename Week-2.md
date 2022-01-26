@@ -6,7 +6,7 @@ This week was focused on selection and research of the vulnerability and trying 
 
 ## Issues
 
-The main issue I had was gaining more information on this topic as it was still very new and overall lacked extensive documentation. Also finding time to dedicate was difficult initially as my classes piled on the homework for the week and had to figure out a time schedule.
+The main issue I had was gaining more information on this topic as it was still very new and overall lacked extensive documentation. Also finding time to dedicate was difficult initially as my classes piled on the homework for the week and had to figure out a time schedule. I am working on this by utilizing my calendar more and by reaching out to other students whos capstone are also tied to the current vulnerability I'm looking at. 
 
 ## What ways have I grown?
 
