@@ -6,5 +6,11 @@ This week I moved on from the RCE box to a new Priv ESC that Devin wants as well
 - N/A
 - RCE Box no longer being needed
 
+
+## What ways have I grown?
+- Better at ansible
+- Better at time management
+- Better at Communication
+
 ## What I need to account for
 The end of the semester fast approaching. And the nearing of the last sprint/needs of Devin for the new targets.
