@@ -5,7 +5,7 @@ This sprint I will be finalizing the Bree redeployment as well as continuing to 
 ## Objectives
 - Finish Bree ansible
 - Workaround Cockpit file automation errors
-- Generate OVF and deploy
+- Generate OVF and deploy(Done in vcenter with a base image)
 - Deploy Bree
 - Build RCE
 - Automate RCE
