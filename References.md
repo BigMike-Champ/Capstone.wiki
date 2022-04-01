@@ -26,5 +26,5 @@
 | | Project 2 vulnerability
 | [13](references#13) | [“PHP Code Injection in Versions < 0.6.1 · Issue #1382 · Agentejo/Cockpit.” GitHub, https://github.com/agentejo/cockpit/issues/1382. Accessed 17 Nov. 2021.](https://github.com/agentejo/cockpit/issues/1382)
 | | Proof of Concept that shows this vulnerability works
-| [14](references#14) || Install Cockpit CMS on Ubuntu 16.04 | 18.04 | 18.10 with Apache2 and PHP 7.2 - Website for Students. 21 Nov. 2018, https://websiteforstudents.com/install-cockpit-cms-on-ubuntu-16-04-18-04-18-10-with-apache2-and-php-7-2/.
+| [14](references#14) | ["Install Cockpit CMS on Ubuntu 16.04 18.04  18.10 with Apache2 and PHP 7.2 - Website for Students. 21 Nov. 2018, https://websiteforstudents.com/install-cockpit-cms-on-ubuntu-16-04-18-04-18-10-with-apache2-and-php-7-2/."](https://websiteforstudents.com/install-cockpit-cms-on-ubuntu-16-04-18-04-18-10-with-apache2-and-php-7-2/)
 | | Setup Instructions
