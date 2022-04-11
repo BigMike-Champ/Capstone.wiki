@@ -9,6 +9,7 @@ For the final sprint the goal is to build one final box for Devin's environment.
 - Test the attack
 - Write a report
 - Be tested by a second person
+- Document
 
 ### Board:
 [Spring Board](https://github.com/BigMike-Champ/Capstone/projects/3)
