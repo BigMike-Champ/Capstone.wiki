@@ -30,5 +30,5 @@
 | | Setup Instructions for the Bree target
 | [15](references#15) | ["Ansible.Builtin.Unarchive – Unpacks an Archive after (Optionally) Copying It from the Local Machine — Ansible Documentation. https://docs.ansible.com/ansible/latest/collections/ansible/builtin/unarchive_module.html. Accessed 1 Apr. 2022."](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/unarchive_module.html)
 | | Helped to learn to send the Cockpit files through ansible.
-| [16](references#16) | ["“TryHackMe | Polkit: CVE-2021-3560.” TryHackMe, https://tryhackme.com/room/polkit. Accessed 24 Apr. 2022."](https://tryhackme.com/room/polkit)
+| [16](references#16) | ["TryHackMe  Polkit: CVE-2021-3560.” TryHackMe, https://tryhackme.com/room/polkit. Accessed 24 Apr. 2022."](https://tryhackme.com/room/polkit)
 | | How to do Polkit Vulnerability.
