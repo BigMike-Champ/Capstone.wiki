@@ -2,20 +2,6 @@
 * [Linkedin](https://www.linkedin.com/in/michaeljosephverdi/)
 * [Email](michael.verdi@mymail.champlain.edu)
 
-## Project Overview
-
-### Summary
-
-
-
-### Objectives
-
-
-
-### Outcomes
-
-
-
 ***
 ## [[Topics]]
 
