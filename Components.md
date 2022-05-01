@@ -8,4 +8,8 @@ The documentation will be how the process is repeated and provided clarity to al
 
 ## Storyboard:
 
-The storyboard writeup on the purpose of the CVE, the application in the environment and the layout of the target on the machine. The target endgoal of the vulnerability will also be described here. This storyboard will also be a description on how the vulnerability might have been found and will be a demonstration of the understanding of the vulnerability. Assigned to Daniel Belair
+The storyboard writeup on the purpose of the CVE, the application in the environment and the layout of the target on the machine. The target endgoal of the vulnerability will also be described here. This storyboard will also be a description on how the vulnerability might have been found and will be a demonstration of the understanding of the vulnerability.
+
+## Decision and Research:
+
+This will be a vulnerability found on Exploitdb that we will decide as a group is the path we would like to pursue. It will involve finding the OS, specific version of the software and the tools/methods of attack. 
