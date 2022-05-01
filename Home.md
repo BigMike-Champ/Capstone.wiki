@@ -23,13 +23,8 @@ This project involved myself and my Capstone team assisting one of our professor
 [Spring Board](https://github.com/BigMike-Champ/Capstone/projects/3)
 
 ***
-| Sprints    | 
-| ----------- | 
-| [Sprint 1](https://github.com/BigMike-Champ/Capstone/wiki/Sprint-1) | 
-| [Sprint 2](https://github.com/BigMike-Champ/Capstone/wiki/Sprint-2) | 
-| [Sprint 3](https://github.com/BigMike-Champ/Capstone/wiki/Sprint-3) |
-| [Sprint 4](https://github.com/BigMike-Champ/Capstone/wiki/Sprint-4) |
 
+[Sprints](https://github.com/BigMike-Champ/Capstone/wiki/Sprints)
 ***
 ## Targets Worked On:
 
