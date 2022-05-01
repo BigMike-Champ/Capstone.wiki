@@ -37,11 +37,11 @@ This project involved myself and my Capstone team assisting one of our professor
 ***
 ### Bree:
 
-### Description:
+Description:
 
 A Cockpit RCE vulnerability, CVE-2018-12613
 
-### Cockpit Files:
+Cockpit Files:
 
 https://github.com/BigMike-Champ/Capstone/tree/main/files
 
@@ -51,7 +51,7 @@ https://github.com/BigMike-Champ/Capstone/tree/main/files
 
 Worked on with the Team as an RCE, CVE-2018-12613
 
-### DOCS:
+DOCS:
 
 https://github.com/BigMike-Champ/Capstone/wiki/Target-1-Documentation
 
